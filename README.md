@@ -1,8 +1,8 @@
-<h2>Olá, eu sou a Sacha 🌿</h2>
+<h2> 🌿sacha🌿</h2>
 
 Sanitarista e analista de dados em saúde, baseada em Brasília. Trabalho com **epidemiologia aplicada e monitoramento da qualidade da Atenção Primária à Saúde** no Ministério da Saúde, transformando dados dos sistemas de informação do SUS em painéis, boletins e relatórios automatizados que apoiam a tomada de decisão.
 
-Antes disso, atuei por quase quatro anos na vigilância em saúde — emergências em saúde pública e arboviroses (dengue, chikungunya, zika) —, com nowcasting, canais endêmicos, planos de contingência e automação de relatórios para comitês de monitoramento.
+Antes disso, atuei em vigilância em saúde: emergências em saúde pública e arboviroses (dengue, chikungunya, zika), com nowcasting, canais endêmicos, planos de contingência e automação de relatórios para comitês de monitoramento.
 
 ### 🧰 Ferramentas
 
