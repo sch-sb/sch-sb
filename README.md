@@ -21,7 +21,7 @@ Antes disso, atuei por quase quatro anos na vigilância em saúde — emergênci
 | [**grafico_temporada**](https://github.com/sch-sb/grafico_temporada) · [**_chik**](https://github.com/sch-sb/grafico_temporada_chik) | Compara temporadas de dengue e chikungunya no eixo sazonal (SE 27 → SE 26), por Brasil, região e UF |
 | [**padronizacao_taxa_TB**](https://github.com/sch-sb/padronizacao_taxa_TB) | Padronização direta de taxas de incidência de tuberculose por sexo, para as 27 UFs |
 | [**CME_automatizado**](https://github.com/sch-sb/CME_automatizado) | Gera automaticamente, em PowerPoint, a apresentação semanal do Comitê de Monitoramento de Eventos |
-| [**SARIMA_niteroi**](https://github.com/sch-sb/SARIMA_niteroi) | Modelagem SARIMA da série histórica de casos de dengue (SINAN, 2008–2025) em Niterói |
+| [**SARIMA_niteroi**](https://github.com/sch-sb/SARIMA_niteroi) | Série temporal interrompida (SARIMA + contrafactual) do impacto da *Wolbachia* sobre a dengue em Niterói, com Itaboraí como controle |
 | [**relatorio_CIEVS**](https://github.com/sch-sb/relatorio_CIEVS) | Automação do relatório da equipe de detecção do CIEVS-DF (R Markdown + `officer`) |
 | [**garden-hermit**](https://sch-sb.github.io/garden-hermit/) | Meu jardim digital: notas e leituras sobre saúde, natureza, arte e literatura |
 
